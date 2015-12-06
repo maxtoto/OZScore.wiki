@@ -1,1 +1,1 @@
-code:0;http:www.baidu.com
+o;www.baidu.com
