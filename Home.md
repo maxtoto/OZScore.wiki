@@ -1,1 +1,1 @@
-o;www.baidu.com
+0;www.baidu.com
