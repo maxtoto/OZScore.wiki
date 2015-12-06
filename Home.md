@@ -1,1 +1,1 @@
-0;www.baidu.com
+0;http://www.ozscore.com
